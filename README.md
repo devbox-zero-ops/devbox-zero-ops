@@ -19,3 +19,6 @@ Building zero-backend browser utilities, Web3/Bittensor developer infrastructure
 - [Discord Ticket, AI Support & Wallet Verification Bot ($35)](https://laborx.com/gigs/i-will-build-a-custom-discord-ticket-ai-support-amp-wallet-verification-bot-127979)
 - [Python Playwright Scraper + Telegram Alert Control Bot ($35)](https://laborx.com/gigs/i-will-build-a-python-playwright-scraper-and-telegram-alert-control-bot-for-data-or-web3-127980)
 - [n8n AI Workflows, MCP Servers & Automation Pipelines ($30)](https://laborx.com/gigs/i-will-configure-n8n-ai-workflows-mcp-servers-and-claude-code-automation-pipelines-127981)
+
+### Ready-to-Deploy Developer Kits
+- **[WebWatch Pro ($14.99)](https://gumroadchen.gumroad.com/l/mftjhd)** — Self-hosted Python Playwright (Chromium) + Telegram Bot + SQLite deduplication web monitor with instant PNG screenshot alerts (16 files, 16/16 pytest passing, MIT commercial license).
