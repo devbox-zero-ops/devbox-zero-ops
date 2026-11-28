@@ -23,3 +23,6 @@ Building zero-backend browser utilities, Web3/Bittensor developer infrastructure
 ### Ready-to-Deploy Developer Kits
 - **[WebWatch Pro ($14.99)](https://gumroadchen.gumroad.com/l/mftjhd)** — Self-hosted Python Playwright (Chromium) + Telegram Bot + SQLite deduplication web monitor with instant PNG screenshot alerts (16 files, 16/16 pytest passing, MIT commercial license).
 - **[CronPulse Pro ($19)](https://gumroadchen.gumroad.com/l/oiwklt)** — Self-hosted Python Website Uptime, TLS/SSL Expiry & API Latency Monitor with Telegram/Discord/HMAC Webhook Alerts & Static HTML Status Page Generator (20 files, 7/7 pytest passing, MIT commercial license).
+- **[BackupVault Pro ($14.99)](https://gumroadchen.gumroad.com/l/backupvault-pro)** — Encrypted self-hosted SQLite WAL & server backup kit with GFS retention, automated restore-drill verification, Telegram/Discord/HMAC alerts & Docker/systemd templates (MIT License, 7/7 pytest).
+
+📝 **Engineering Blog**: [Hashnode](https://devbox-zero-ops.hashnode.dev) · [Dev.to](https://dev.to/devboxzeroops)
