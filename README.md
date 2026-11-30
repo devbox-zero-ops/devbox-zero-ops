@@ -21,11 +21,13 @@ Building zero-backend browser utilities, Web3/Bittensor developer infrastructure
 - [n8n AI Workflows, MCP Servers & Automation Pipelines ($30)](https://laborx.com/gigs/i-will-configure-n8n-ai-workflows-mcp-servers-and-claude-code-automation-pipelines-127981)
 
 ### Ready-to-Deploy Developer Kits
-- **[WebWatch Pro ($14.99)](https://gumroadchen.gumroad.com/l/mftjhd)** — Self-hosted Python Playwright (Chromium) + Telegram Bot + SQLite deduplication web monitor with instant PNG screenshot alerts (16 files, 16/16 pytest passing, MIT commercial license).
-- **[CronPulse Pro ($19)](https://gumroadchen.gumroad.com/l/oiwklt)** — Self-hosted Python Website Uptime, TLS/SSL Expiry & API Latency Monitor with Telegram/Discord/HMAC Webhook Alerts & Static HTML Status Page Generator (20 files, 7/7 pytest passing, MIT commercial license).
-- **[BackupVault Pro ($14.99)](https://gumroadchen.gumroad.com/l/backupvault-pro)** — Encrypted self-hosted SQLite WAL & server backup kit with GFS retention, automated restore-drill verification, Telegram/Discord/HMAC alerts & Docker/systemd templates (MIT License, 7/7 pytest).
-- 🔥 **[Self-Hosted Python Ops Bundle ($29 — Save 40%)](https://gumroadchen.gumroad.com/l/python-ops-bundle)** — All 3 production kits (`WebWatch Pro` + `CronPulse Pro` + `BackupVault Pro`, 55+ files, 30/30 pytest, MIT Commercial License).
-- **[AuditTrail Sentinel ($39)](https://gumroadchen.gumroad.com/l/detwmz)** — Serverless Atlassian Forge (Node.js 22, Rovo Agent + MCP) SOC-2 / ISO-27001 / HIPAA Jira & Confluence compliance kit ([Live Sandbox](https://devbox-zero-ops.github.io/audittrail-sentinel/) · [MIT Source](https://github.com/devbox-zero-ops/audittrail-sentinel))
+- **[WebWatch Pro ($2.99+)](https://gumroadchen.gumroad.com/l/mftjhd)** — Self-hosted Python Playwright (Chromium) + Telegram Bot + SQLite deduplication web monitor with instant PNG screenshot alerts (16 files, 16/16 pytest passing, MIT commercial license).
+- **[CronPulse Pro ($3.99+)](https://gumroadchen.gumroad.com/l/oiwklt)** — Self-hosted Python Website Uptime, TLS/SSL Expiry & API Latency Monitor with Telegram/Discord/HMAC Webhook Alerts & Static HTML Status Page Generator (20 files, 7/7 pytest passing, MIT commercial license).
+- **[BackupVault Pro ($2.99+)](https://gumroadchen.gumroad.com/l/backupvault-pro)** — Encrypted self-hosted SQLite WAL & server backup kit with GFS retention, automated restore-drill verification, Telegram/Discord/HMAC alerts & Docker/systemd templates (MIT License, 7/7 pytest).
+- 🔥 **[Self-Hosted Python Ops Bundle ($5.99+ — Save 40%)](https://gumroadchen.gumroad.com/l/python-ops-bundle)** — All 3 production kits (`WebWatch Pro` + `CronPulse Pro` + `BackupVault Pro`, 55+ files, 30/30 pytest, MIT Commercial License).
+- **[AuditTrail Sentinel ($9.99+)](https://gumroadchen.gumroad.com/l/detwmz)** — Serverless Atlassian Forge (Node.js 22, Rovo Agent + MCP) SOC-2 / ISO-27001 / HIPAA Jira & Confluence compliance kit ([Live Sandbox](https://devbox-zero-ops.github.io/audittrail-sentinel/) · [MIT Source](https://github.com/devbox-zero-ops/audittrail-sentinel))
 - 🆓 **[vps-ops-check (Free MIT CLI)](https://github.com/devbox-zero-ops/vps-ops-check)** — Zero-dependency pure-Python CLI for instant HTTP/SSL cert expiry checks & lock-safe SQLite WAL integrity/backup verification.
 
 📝 **Engineering Blog**: [Hashnode](https://devbox-zero-ops.hashnode.dev) · [Dev.to](https://dev.to/devboxzeroops)
+
+- **PerpPulse pm-AMM** — Dynamic Gaussian prediction market AMM for Solana perp funding-rate hedges (`-42.4%` LVR vs CPMM, `8/8` tests): [Live Simulator](https://devbox-zero-ops.github.io/perppulse-pmamm/) · [Repo](https://github.com/devbox-zero-ops/perppulse-pmamm)
