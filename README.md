@@ -25,6 +25,7 @@ Building zero-backend browser utilities, Web3/Bittensor developer infrastructure
 - **[CronPulse Pro ($19)](https://gumroadchen.gumroad.com/l/oiwklt)** — Self-hosted Python Website Uptime, TLS/SSL Expiry & API Latency Monitor with Telegram/Discord/HMAC Webhook Alerts & Static HTML Status Page Generator (20 files, 7/7 pytest passing, MIT commercial license).
 - **[BackupVault Pro ($14.99)](https://gumroadchen.gumroad.com/l/backupvault-pro)** — Encrypted self-hosted SQLite WAL & server backup kit with GFS retention, automated restore-drill verification, Telegram/Discord/HMAC alerts & Docker/systemd templates (MIT License, 7/7 pytest).
 - 🔥 **[Self-Hosted Python Ops Bundle ($29 — Save 40%)](https://gumroadchen.gumroad.com/l/python-ops-bundle)** — All 3 production kits (`WebWatch Pro` + `CronPulse Pro` + `BackupVault Pro`, 55+ files, 30/30 pytest, MIT Commercial License).
+- **[AuditTrail Sentinel ($39)](https://gumroadchen.gumroad.com/l/detwmz)** — Serverless Atlassian Forge (Node.js 22, Rovo Agent + MCP) SOC-2 / ISO-27001 / HIPAA Jira & Confluence compliance kit ([Live Sandbox](https://devbox-zero-ops.github.io/audittrail-sentinel/) · [MIT Source](https://github.com/devbox-zero-ops/audittrail-sentinel))
 - 🆓 **[vps-ops-check (Free MIT CLI)](https://github.com/devbox-zero-ops/vps-ops-check)** — Zero-dependency pure-Python CLI for instant HTTP/SSL cert expiry checks & lock-safe SQLite WAL integrity/backup verification.
 
 📝 **Engineering Blog**: [Hashnode](https://devbox-zero-ops.hashnode.dev) · [Dev.to](https://dev.to/devboxzeroops)
