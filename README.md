@@ -31,3 +31,4 @@ Building zero-backend browser utilities, Web3/Bittensor developer infrastructure
 📝 **Engineering Blog**: [Hashnode](https://devbox-zero-ops.hashnode.dev) · [Dev.to](https://dev.to/devboxzeroops)
 
 - **PerpPulse pm-AMM** — Dynamic Gaussian prediction market AMM for Solana perp funding-rate hedges (`-42.4%` LVR vs CPMM, `8/8` tests): [Live Simulator](https://devbox-zero-ops.github.io/perppulse-pmamm/) · [Repo](https://github.com/devbox-zero-ops/perppulse-pmamm)
+- **CircuitPulse Daily** — Deterministic 365-day neon signal-routing puzzle for Reddit Devvit Web (`7/7` tests, Redis leaderboard & spoiler-free emoji sharing): [Play Live](https://devbox-zero-ops.github.io/circuitpulse-daily/) · [Repo](https://github.com/devbox-zero-ops/circuitpulse-daily)
